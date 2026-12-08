@@ -3,32 +3,32 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Fusteria Massana · Fusteria a mida</title>
-  <meta name="claude:search" content="Web d'una sola pàgina per a una fusteria artesanal, en català. Presenta serveis de mobles a mida, cuines, portes, armaris i restauració, una galeria de feines, una secció de qui som i un formulari de contacte. Estil càlid amb tons de fusta i tipografia amb serifa.">
-  <meta name="description" content="Fusteria Massana: mobles a mida, cuines, portes, armaris i restauració de fusta. Demana pressupost sense compromís.">
-  <link rel="canonical" href="https://fusteriamassana.com/">
-  <meta property="og:title" content="Fusteria Massana · Fusteria a mida">
-  <meta property="og:description" content="Mobles a mida, cuines, portes, armaris i restauració de fusta.">
-  <meta property="og:url" content="https://fusteriamassana.com/">
+  <title>Fusteria Massana · Finestres de fusta a mida</title>
+  <meta name="description" content="Fusteria Massana: finestres de fusta a mida, portes, cuines, armaris i restauració. Fabricació pròpia al taller. Demana pressupost sense compromís.">
+  <meta property="og:title" content="Fusteria Massana · Finestres de fusta a mida">
+  <meta property="og:description" content="Finestres de fusta a mida, fetes al nostre taller. També portes, cuines, armaris i restauració.">
   <meta property="og:type" content="website">
+  <meta name="theme-color" content="#f3f2ef">
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=3">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
 
   <header class="site-header">
     <div class="container header-inner">
       <a href="#inici" class="logo" aria-label="Fusteria Massana, inici">
-        <img src="img/favicon.svg" alt="" width="34" height="34">
+        <img src="img/favicon.svg" alt="" width="32" height="32">
         <span>Fusteria <strong>Massana</strong></span>
       </a>
       <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Obrir el menú">
         <span></span><span></span><span></span>
       </button>
       <nav id="nav" class="nav">
+        <a href="#finestres">Finestres</a>
         <a href="#serveis">Serveis</a>
         <a href="#feines">Feines fetes</a>
         <a href="#nosaltres">Nosaltres</a>
@@ -38,92 +38,304 @@
   </header>
 
   <main>
-    <!-- INICI -->
+    <!-- INICI: finestra interactiva -->
     <section id="inici" class="hero">
+      <div class="hero-light" aria-hidden="true"></div>
       <div class="container hero-inner">
-        <p class="eyebrow">Fusteria artesanal</p>
-        <h1>Fusta feta a mida,<br>pensada per durar.</h1>
-        <p class="lead">Dissenyem, fabriquem i instal·lem mobles, cuines, portes i armaris adaptats al teu espai. Treball de proximitat, amb materials de qualitat i acabats cuidats.</p>
-        <div class="hero-actions">
-          <a href="#contacte" class="btn">Demana pressupost</a>
-          <a href="tel:+34600000000" class="btn btn-ghost">Truca'ns</a>
+        <div class="hero-text">
+          <p class="eyebrow">Finestres de fusta a mida</p>
+          <h1>Llum natural,<br><em>emmarcada en fusta.</em></h1>
+          <p class="lead">Dissenyem i fabriquem finestres de fusta al nostre taller: càlides, aïllants i pensades per durar dècades. Obre la finestra i tria'n l'obertura i l'acabat.</p>
+          <div class="hero-actions">
+            <a href="#contacte" class="btn">Demana pressupost</a>
+            <a href="#finestres" class="btn btn-ghost">Veure les finestres</a>
+          </div>
+        </div>
+
+        <div class="configurator">
+          <button type="button" class="win" id="win" data-type="practicable" aria-pressed="false" aria-label="Obre o tanca la finestra">
+            <span class="win-frame">
+              <span class="win-opening">
+                <span class="win-outside" aria-hidden="true">
+                  <svg viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice">
+                    <defs>
+                      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0" stop-color="#d9dee2"/>
+                        <stop offset="1" stop-color="#f2f1ed"/>
+                      </linearGradient>
+                    </defs>
+                    <rect width="300" height="400" fill="url(#sky)"/>
+                    <circle cx="205" cy="120" r="34" fill="#faf7f0" opacity=".9"/>
+                    <path d="M0 230 Q60 180 120 210 T240 195 T300 205 V400 H0Z" fill="#c8cdd1"/>
+                    <path d="M0 260 Q70 225 150 250 T300 240 V400 H0Z" fill="#adb3b7"/>
+                    <g fill="#7d8488">
+                      <path d="M30 262 l9 -34 l9 34z"/><path d="M44 260 l7 -26 l7 26z"/>
+                      <path d="M214 248 l10 -38 l10 38z"/><path d="M230 250 l7 -27 l7 27z"/><path d="M245 247 l9 -33 l9 33z"/>
+                    </g>
+                    <rect y="275" width="300" height="38" fill="#d3d9dc"/>
+                    <path d="M0 290 H300" stroke="#e6eaec" stroke-width="2"/>
+                    <path d="M0 312 Q90 300 170 316 T300 310 V400 H0Z" fill="#8f9598"/>
+                    <g fill="#5f6669">
+                      <rect x="36" y="300" width="5" height="40"/>
+                      <path d="M38.5 170 l-16 58 h9 l-14 44 h10 l-13 38 h48 l-13 -38 h10 l-14 -44 h9z"/>
+                      <rect x="262" y="290" width="5" height="50"/>
+                      <path d="M264.5 150 l-17 62 h10 l-15 48 h11 l-14 42 h50 l-14 -42 h11 l-15 -48 h10z"/>
+                    </g>
+                  </svg>
+                </span>
+                <span class="leaf leaf-l"><span class="glass"></span></span>
+                <span class="leaf leaf-r"><span class="glass"></span></span>
+              </span>
+            </span>
+            <span class="win-sill" aria-hidden="true">
+              <svg class="plant" viewBox="0 0 40 50"><path d="M20 30 C14 20 8 18 4 10 C12 12 18 18 20 28 C22 14 28 6 34 4 C32 14 26 22 21 30" fill="#7f8a7c"/><path d="M11 30 h18 l-3 18 h-12z" fill="#e8e5df" stroke="#b9b5ae"/></svg>
+            </span>
+          </button>
+
+          <div class="config-panel">
+            <div class="config-row">
+              <span class="config-label" id="lbl-type">Obertura</span>
+              <div class="seg" role="radiogroup" aria-labelledby="lbl-type">
+                <button type="button" role="radio" aria-checked="true" data-type="practicable">Practicable</button>
+                <button type="button" role="radio" aria-checked="false" data-type="tilt">Oscil·lobatent</button>
+                <button type="button" role="radio" aria-checked="false" data-type="sliding">Corredissa</button>
+              </div>
+            </div>
+            <div class="config-row">
+              <span class="config-label" id="lbl-wood">Acabat</span>
+              <div class="swatches" role="radiogroup" aria-labelledby="lbl-wood">
+                <button type="button" role="radio" aria-checked="true" data-wood="#b8946a" data-name="Roure natural" style="--c:#b8946a" aria-label="Roure natural"></button>
+                <button type="button" role="radio" aria-checked="false" data-wood="#ddc7a3" data-name="Pi nòrdic" style="--c:#ddc7a3" aria-label="Pi nòrdic"></button>
+                <button type="button" role="radio" aria-checked="false" data-wood="#ece9e3" data-name="Blanc trencat" style="--c:#ece9e3" aria-label="Blanc trencat"></button>
+                <button type="button" role="radio" aria-checked="false" data-wood="#8e8a84" data-name="Gris fum" style="--c:#8e8a84" aria-label="Gris fum"></button>
+                <button type="button" role="radio" aria-checked="false" data-wood="#44484b" data-name="Antracita" style="--c:#44484b" aria-label="Antracita"></button>
+              </div>
+            </div>
+            <div class="config-foot">
+              <p class="config-now" aria-live="polite"><span id="now-type">Practicable</span> · <span id="now-wood">Roure natural</span></p>
+              <button type="button" class="btn btn-small" id="win-toggle">Obre la finestra</button>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- SERVEIS -->
-    <section id="serveis" class="section">
+    <!-- FINESTRES -->
+    <section id="finestres" class="section">
       <div class="container">
-        <header class="section-head">
-          <p class="eyebrow">Què fem</p>
-          <h2>Serveis</h2>
+        <header class="section-head reveal">
+          <p class="eyebrow">El nostre producte estrella</p>
+          <h2>Finestres de fusta</h2>
+          <p class="section-sub">Cada finestra es dissenya i es fabrica per al seu forat, amb el tipus d'obertura, la fusta i l'acabat que vulguis.</p>
         </header>
-        <div class="cards">
-          <article class="card">
-            <svg class="card-icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="10" width="36" height="28" rx="2"/><path d="M6 22h36M24 22v16M16 30h2M30 30h2"/></svg>
-            <h3>Mobles a mida</h3>
-            <p>Estanteries, taules, mobles de bany i tot allò que necessitis, fet a la mida exacta del teu espai.</p>
+
+        <div class="wtiles">
+          <article class="wtile reveal">
+            <div class="wtile-art">
+              <svg viewBox="0 0 120 140" aria-hidden="true">
+                <rect class="fr" x="18" y="12" width="84" height="116"/>
+                <rect class="gl" x="24" y="18" width="36" height="104"/><path class="mu" d="M24 56 H60"/>
+                <g class="op op-r"><rect class="gl" x="60" y="18" width="36" height="104"/><path class="mu" d="M60 56 H96"/></g>
+                <path class="sym" d="M96 18 L60 70 L96 122"/>
+              </svg>
+            </div>
+            <h3>Practicables</h3>
+            <p>La finestra de tota la vida: una o dues fulles que s'obren cap a dins. Ventilació total i neteja fàcil.</p>
+            <button type="button" class="link" data-try="practicable">Prova-la a dalt ↑</button>
           </article>
-          <article class="card">
-            <svg class="card-icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="20" width="36" height="20" rx="2"/><rect x="6" y="6" width="36" height="9" rx="2"/><path d="M24 20v20M18 28h2M28 28h2"/></svg>
-            <h3>Cuines</h3>
-            <p>Disseny i fabricació de cuines funcionals i resistents, amb la distribució que millor s'adapti a tu.</p>
+
+          <article class="wtile reveal">
+            <div class="wtile-art">
+              <svg viewBox="0 0 120 140" aria-hidden="true">
+                <rect class="fr" x="24" y="12" width="72" height="116"/>
+                <g class="op op-b"><rect class="gl" x="30" y="18" width="60" height="104"/><path class="mu" d="M30 56 H90"/></g>
+                <path class="sym" d="M30 122 L60 18 L90 122"/>
+              </svg>
+            </div>
+            <h3>Oscil·lobatents</h3>
+            <p>S'obren com una practicable o s'inclinen per dalt per ventilar sense corrents d'aire ni perill.</p>
+            <button type="button" class="link" data-try="tilt">Prova-la a dalt ↑</button>
           </article>
-          <article class="card">
-            <svg class="card-icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="12" y="4" width="24" height="40" rx="1"/><circle cx="31" cy="25" r="1.6"/></svg>
-            <h3>Portes i finestres</h3>
-            <p>Portes d'interior i d'entrada, finestres i porticons de fusta, nous o restaurats.</p>
+
+          <article class="wtile reveal">
+            <div class="wtile-art">
+              <svg viewBox="0 0 120 140" aria-hidden="true">
+                <rect class="fr" x="10" y="32" width="100" height="76"/>
+                <rect class="gl" x="16" y="38" width="46" height="64"/>
+                <g class="op op-s"><rect class="gl" x="58" y="38" width="46" height="64"/></g>
+                <path class="sym" d="M70 70 H96 M88 64 l8 6 l-8 6"/>
+              </svg>
+            </div>
+            <h3>Corredisses</h3>
+            <p>Fulles que llisquen sense ocupar espai. Ideals per a grans obertures i sortides a terrasses.</p>
+            <button type="button" class="link" data-try="sliding">Prova-la a dalt ↑</button>
           </article>
-          <article class="card">
-            <svg class="card-icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="4" width="32" height="40" rx="1"/><path d="M24 4v40M20 24h1M27 24h1"/></svg>
-            <h3>Armaris i vestidors</h3>
-            <p>Armaris encastats i vestidors que aprofiten cada centímetre, amb l'interior que necessitis.</p>
+
+          <article class="wtile reveal">
+            <div class="wtile-art">
+              <svg viewBox="0 0 120 140" aria-hidden="true">
+                <rect class="fr" x="28" y="4" width="64" height="132"/>
+                <rect class="gl" x="33" y="9" width="27" height="84"/><rect class="pn" x="33" y="97" width="27" height="34"/>
+                <g class="op op-r"><rect class="gl" x="60" y="9" width="27" height="84"/><rect class="pn" x="60" y="97" width="27" height="34"/></g>
+              </svg>
+            </div>
+            <h3>Balconeres</h3>
+            <p>Portes vidrieres per sortir al balcó o al jardí, amb sòcol de fusta i la mateixa estètica que les finestres.</p>
+            <a href="#contacte" class="link">Demana pressupost →</a>
           </article>
-          <article class="card">
-            <svg class="card-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 40l20-20M28 20l6-6 6 6-6 6zM14 34l-4 4"/></svg>
-            <h3>Restauració</h3>
-            <p>Recuperem mobles antics i elements de fusta perquè tornin a lluir com el primer dia.</p>
+
+          <article class="wtile reveal">
+            <div class="wtile-art">
+              <svg viewBox="0 0 120 140" aria-hidden="true">
+                <path class="fr" d="M22 128 V60 A38 38 0 0 1 98 60 V128 Z"/>
+                <path class="gl" d="M28 122 V60 A32 32 0 0 1 92 60 V122 Z"/>
+                <path class="mu" d="M60 28 V122 M28 72 H92"/>
+                <g class="op op-glow"><path class="mu" d="M60 60 L37 37 M60 60 L83 37"/></g>
+              </svg>
+            </div>
+            <h3>Finestres especials</h3>
+            <p>Arcs, ulls de bou, fixes de grans dimensions o rèpliques de finestres antigues per a cases amb història.</p>
+            <a href="#contacte" class="link">Demana pressupost →</a>
           </article>
-          <article class="card">
-            <svg class="card-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M4 40h40M8 40V22l16-12 16 12v18"/><path d="M18 40V28h12v12"/></svg>
-            <h3>Reformes i instal·lacions</h3>
-            <p>Parquet, revestiments, escales i treballs de fusteria per a obra nova i reformes.</p>
+
+          <article class="wtile reveal">
+            <div class="wtile-art">
+              <svg viewBox="0 0 120 140" aria-hidden="true">
+                <rect class="fr" x="30" y="16" width="60" height="108"/>
+                <rect class="gl" x="35" y="21" width="50" height="98"/><path class="mu" d="M60 21 V119 M35 58 H85"/>
+                <g class="op op-shl"><rect class="sh" x="30" y="16" width="30" height="108"/><path class="lv" d="M34 28 H56 M34 38 H56 M34 48 H56 M34 58 H56 M34 68 H56 M34 78 H56 M34 88 H56 M34 98 H56 M34 108 H56"/></g>
+                <g class="op op-shr"><rect class="sh" x="60" y="16" width="30" height="108"/><path class="lv" d="M64 28 H86 M64 38 H86 M64 48 H86 M64 58 H86 M64 68 H86 M64 78 H86 M64 88 H86 M64 98 H86 M64 108 H86"/></g>
+              </svg>
+            </div>
+            <h3>Porticons i persianes</h3>
+            <p>Porticons de lamel·les i persianes de fusta, nous o restaurats, que protegeixen del sol i donen caràcter a la façana.</p>
+            <a href="#contacte" class="link">Demana pressupost →</a>
           </article>
         </div>
+      </div>
+    </section>
+
+    <!-- PER QUÈ FUSTA -->
+    <section class="section section-dark">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Per què fusta</p>
+          <h2>Un material viu, <em>càlid i durador</em></h2>
+        </header>
+        <ul class="perks">
+          <li class="reveal">
+            <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 6v28M8 13l24 14M32 13L8 27"/></svg>
+            <strong>Aïllament</strong>
+            <span>La fusta és un aïllant natural: menys fred a l'hivern, menys calor a l'estiu i menys soroll.</span>
+          </li>
+          <li class="reveal">
+            <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 34V16M20 22c-6 0-10-4-10-12 7 0 10 5 10 12zm0-4c0-7 4-12 11-12 0 8-4 12-11 12z"/></svg>
+            <strong>Natural</strong>
+            <span>Un material renovable que es pot reparar i renovar, en lloc de llençar-lo.</span>
+          </li>
+          <li class="reveal">
+            <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 30h28M6 30V26M13 30v-3M20 30v-4M27 30v-3M34 30v-4M10 10h20v12H10z"/></svg>
+            <strong>A mida exacta</strong>
+            <span>Mesurem cada forat i fabriquem la finestra perquè hi encaixi al mil·límetre.</span>
+          </li>
+          <li class="reveal">
+            <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 32l14-14M22 18l4-8 8 4-4 8-8-4M12 28l-4 4"/></svg>
+            <strong>Per tota la vida</strong>
+            <span>Amb un bon acabat i un mínim manteniment, una finestra de fusta dura dècades.</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ALTRES SERVEIS -->
+    <section id="serveis" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">També fem</p>
+          <h2>Altres treballs de fusteria</h2>
+        </header>
+        <div class="cards">
+          <article class="card reveal">
+            <svg class="card-icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="12" y="4" width="24" height="40" rx="1"/><circle cx="31" cy="25" r="1.6"/></svg>
+            <h3>Portes</h3>
+            <p>Portes d'entrada i d'interior, noves o restaurades, a joc amb les finestres.</p>
+          </article>
+          <article class="card reveal">
+            <svg class="card-icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="20" width="36" height="20" rx="2"/><rect x="6" y="6" width="36" height="9" rx="2"/><path d="M24 20v20M18 28h2M28 28h2"/></svg>
+            <h3>Cuines</h3>
+            <p>Cuines de fusta funcionals i resistents, amb la distribució que millor t'encaixi.</p>
+          </article>
+          <article class="card reveal">
+            <svg class="card-icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="4" width="32" height="40" rx="1"/><path d="M24 4v40M20 24h1M27 24h1"/></svg>
+            <h3>Armaris i vestidors</h3>
+            <p>Armaris encastats que aprofiten cada centímetre, amb l'interior que necessitis.</p>
+          </article>
+          <article class="card reveal">
+            <svg class="card-icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="10" width="36" height="28" rx="2"/><path d="M6 22h36M24 22v16M16 30h2M30 30h2"/></svg>
+            <h3>Mobles a mida</h3>
+            <p>Estanteries, taules, mobles de bany i tot allò que necessitis, fet a mida.</p>
+          </article>
+          <article class="card reveal">
+            <svg class="card-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 40l20-20M28 20l6-6 6 6-6 6zM14 34l-4 4"/></svg>
+            <h3>Restauració</h3>
+            <p>Recuperem finestres, portes i mobles antics perquè tornin a lluir.</p>
+          </article>
+          <article class="card reveal">
+            <svg class="card-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M4 40h40M8 40V22l16-12 16 12v18"/><path d="M18 40V28h12v12"/></svg>
+            <h3>Reformes</h3>
+            <p>Parquet, revestiments, escales i fusteria per a obra nova i reformes.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCÉS -->
+    <section class="section section-alt">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Com treballem</p>
+          <h2>De la mesura a la instal·lació</h2>
+        </header>
+        <ol class="steps">
+          <li class="reveal"><span class="step-n">01</span><strong>Visita i mesura</strong><span>Venim a casa teva, prenem mides i t'assessorem.</span></li>
+          <li class="reveal"><span class="step-n">02</span><strong>Disseny i pressupost</strong><span>Triem junts fusta, obertura i acabat. Pressupost clar i sense compromís.</span></li>
+          <li class="reveal"><span class="step-n">03</span><strong>Fabricació al taller</strong><span>Fabriquem cada peça al nostre taller, amb cura i precisió.</span></li>
+          <li class="reveal"><span class="step-n">04</span><strong>Instal·lació</strong><span>La col·loquem nosaltres mateixos i deixem l'espai net.</span></li>
+        </ol>
       </div>
     </section>
 
     <!-- FEINES FETES -->
-    <section id="feines" class="section section-alt">
+    <section id="feines" class="section">
       <div class="container">
-        <header class="section-head">
+        <header class="section-head reveal">
           <p class="eyebrow">Portfolio</p>
           <h2>Feines fetes</h2>
           <p class="section-sub">Una mostra d'alguns projectes recents.</p>
         </header>
-        <!-- Per posar fotos reals: desa-les a img/feines/ i substitueix cada <div class="ph"> per
+        <!-- Per posar fotos reals: desa-les a img/feines/ i substitueix cada <div class="ph ..."></div> per
              <img src="img/feines/nom-foto.jpg" alt="Descripció de la feina" loading="lazy"> -->
         <div class="gallery">
-          <figure><div class="ph ph-1"></div><figcaption>Cuina de roure</figcaption></figure>
-          <figure><div class="ph ph-2"></div><figcaption>Armari encastat</figcaption></figure>
-          <figure><div class="ph ph-3"></div><figcaption>Porta d'entrada</figcaption></figure>
-          <figure><div class="ph ph-4"></div><figcaption>Biblioteca a mida</figcaption></figure>
-          <figure><div class="ph ph-5"></div><figcaption>Restauració de calaixera</figcaption></figure>
-          <figure><div class="ph ph-6"></div><figcaption>Escala de fusta</figcaption></figure>
+          <figure class="reveal"><div class="ph ph-1"></div><figcaption>Finestres practicables de roure</figcaption></figure>
+          <figure class="reveal"><div class="ph ph-2"></div><figcaption>Balconera de pi</figcaption></figure>
+          <figure class="reveal"><div class="ph ph-3"></div><figcaption>Porticons restaurats</figcaption></figure>
+          <figure class="reveal"><div class="ph ph-4"></div><figcaption>Cuina de roure</figcaption></figure>
+          <figure class="reveal"><div class="ph ph-5"></div><figcaption>Armari encastat</figcaption></figure>
+          <figure class="reveal"><div class="ph ph-6"></div><figcaption>Porta d'entrada</figcaption></figure>
         </div>
       </div>
     </section>
 
     <!-- NOSALTRES -->
-    <section id="nosaltres" class="section">
+    <section id="nosaltres" class="section section-alt">
       <div class="container about">
-        <div>
+        <div class="reveal">
           <p class="eyebrow">Qui som</p>
-          <h2>Ofici, proximitat i feina ben feta</h2>
+          <h2>Ofici, proximitat i <em>feina ben feta</em></h2>
           <p>A Fusteria Massana treballem la fusta amb cura i dedicació. Escoltem el que necessites, t'assessorem sobre materials i acabats, i ens encarreguem de tot el procés: des del disseny fins a la instal·lació final.</p>
-          <p>Cada projecte és únic, i per això el fem a mida.</p>
+          <p>Cada finestra i cada projecte és únic, i per això el fem a mida.</p>
         </div>
-        <ul class="values">
+        <ul class="values reveal">
           <li><strong>A mida</strong><span>Cada peça adaptada al teu espai.</span></li>
           <li><strong>Qualitat</strong><span>Fustes i ferratges que duren.</span></li>
           <li><strong>Tracte proper</strong><span>Parles directament amb el fuster.</span></li>
@@ -135,7 +347,7 @@
     <!-- CONTACTE -->
     <section id="contacte" class="section section-dark">
       <div class="container contact">
-        <div class="contact-info">
+        <div class="contact-info reveal">
           <p class="eyebrow">Parlem-ne</p>
           <h2>Contacte</h2>
           <p>Explica'ns el teu projecte i et farem un pressupost sense compromís.</p>
@@ -148,9 +360,9 @@
         </div>
 
         <!-- Web3Forms: substitueix LA_TEVA_ACCESS_KEY per la clau que rebràs a https://web3forms.com -->
-        <form class="contact-form" action="https://api.web3forms.com/submit" method="POST" id="contact-form">
+        <form class="contact-form reveal" action="https://api.web3forms.com/submit" method="POST" id="contact-form">
           <input type="hidden" name="access_key" value="LA_TEVA_ACCESS_KEY">
-          <input type="hidden" name="subject" value="Nou missatge des de fusteriamassana.com">
+          <input type="hidden" name="subject" value="Nou missatge des de la web de Fusteria Massana">
           <input type="hidden" name="from_name" value="Web Fusteria Massana">
           <input type="checkbox" name="botcheck" class="hidden" tabindex="-1" autocomplete="off">
 
@@ -161,18 +373,18 @@
             <label>Correu electrònic
               <input type="email" name="email" required autocomplete="email">
             </label>
-            <label>Telèfon <span class="optional">(opcional)</span>
+            <label><span>Telèfon <span class="optional">(opcional)</span></span>
               <input type="tel" name="phone" autocomplete="tel">
             </label>
           </div>
           <label>Missatge
-            <textarea name="message" rows="5" required placeholder="Explica'ns què necessites: tipus de feina, mides aproximades, població…"></textarea>
+            <textarea name="message" rows="5" required placeholder="Explica'ns què necessites: quantes finestres, mides aproximades, població…"></textarea>
           </label>
           <label class="check">
             <input type="checkbox" name="privacitat" required>
             <span>Accepto que les meves dades s'utilitzin per respondre aquesta consulta.</span>
           </label>
-          <button type="submit" class="btn">Envia el missatge</button>
+          <button type="submit" class="btn btn-light">Envia el missatge</button>
           <p class="form-status" role="status" aria-live="polite"></p>
         </form>
       </div>
@@ -196,6 +408,6 @@
     </div>
   </footer>
 
-  <script src="js/main.js"></script>
+  <script src="js/main.js?v=3"></script>
 </body>
 </html>
